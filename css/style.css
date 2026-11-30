@@ -1308,3 +1308,62 @@ body {
     opacity: 1;
   }
 }
+.shooting-stars {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.shooting-stars span {
+  position: absolute;
+  top: -10%;
+  left: 110%;
+  width: 100px;
+  height: 2px;
+  opacity: 0;
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0),
+    #fff,
+    #ffd6df
+  );
+  box-shadow: 0 0 8px #ffb6c8;
+  transform: rotate(-35deg);
+  animation: shootingStar 7s linear infinite;
+}
+
+.shooting-stars span:nth-child(1) {
+  top: 15%;
+  animation-delay: 0s;
+}
+
+.shooting-stars span:nth-child(2) {
+  top: 35%;
+  animation-delay: 2.5s;
+}
+
+.shooting-stars span:nth-child(3) {
+  top: 55%;
+  animation-delay: 5s;
+}
+
+@keyframes shootingStar {
+  0% {
+    transform: translate(0, 0) rotate(-35deg);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  20% {
+    transform: translate(-120vw, 70vh) rotate(-35deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(-120vw, 70vh) rotate(-35deg);
+    opacity: 0;
+  }
+}

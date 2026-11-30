@@ -1416,3 +1416,29 @@ body {
     opacity: 0;
   }
 }
+.moon {
+  position: fixed;
+  top: 9%;
+  right: 12%;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #fff1cf;
+  box-shadow:
+    0 0 15px rgba(255, 241, 207, 0.6),
+    0 0 35px rgba(255, 220, 170, 0.35);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.moon::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 17px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #080006;
+}
+

@@ -1281,3 +1281,30 @@ body {
     opacity: 1;
   }
 }
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background-image:
+    radial-gradient(2px 2px at 10% 20%, #fff 99%, transparent),
+    radial-gradient(1.5px 1.5px at 25% 75%, #fff 99%, transparent),
+    radial-gradient(2px 2px at 45% 15%, #ffd6df 99%, transparent),
+    radial-gradient(1px 1px at 65% 40%, #fff 99%, transparent),
+    radial-gradient(2px 2px at 80% 25%, #ffd6df 99%, transparent),
+    radial-gradient(1.5px 1.5px at 90% 70%, #fff 99%, transparent),
+    radial-gradient(1px 1px at 35% 45%, #fff 99%, transparent),
+    radial-gradient(2px 2px at 70% 85%, #fff 99%, transparent);
+  background-size: 100% 100%;
+  animation: twinkle 4s ease-in-out infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: 0.35;
+  }
+  to {
+    opacity: 1;
+  }
+}

@@ -261,7 +261,11 @@ body {
   height: var(--h);
   border-top-right-radius: var(--h);
   border-bottom-left-radius: var(--h);
-  background-image: linear-gradient(to top, rgba(255, 255, 255, 0.4), #fff);
+  background-image: linear-gradient(
+    to top,
+    rgba(5, 35, 10, 0.5),
+    #3D8B45
+  );
 }
 
 .flower__line__leaf--1 {

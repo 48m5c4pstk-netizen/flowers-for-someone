@@ -168,8 +168,9 @@ body {
   transform: translate(-50%, -100%);
   width: 8vmin;
   height: 8vmin;
-  background-color: #fff;
+  background-color: #8B001A;
   filter: blur(10vmin);
+  opacity: 0.65;
 }
 
 .flower__leaf {

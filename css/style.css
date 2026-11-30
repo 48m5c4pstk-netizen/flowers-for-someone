@@ -1219,3 +1219,30 @@ body {
 }
 
 /*# sourceMappingURL=style.css.map */
+
+.message {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  text-align: center;
+  z-index: 100;
+}
+
+.message p {
+  color: #f5d6dc;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: clamp(12px, 3.5vw, 17px);
+  margin-top: 15px;
+  line-height: 1.6;
+  opacity: 0;
+  animation: messageReveal 2s ease forwards;
+  animation-delay: 6s;
+}
+
+@keyframes messageReveal {
+  to {
+    opacity: 1;
+  }
+}
